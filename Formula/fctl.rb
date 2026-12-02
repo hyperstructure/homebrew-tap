@@ -1,8 +1,8 @@
 class Fctl < Formula
   desc "Software factory for Claude Code: agents in sandboxes on your own machine"
   homepage "https://fctl.sh"
-  url "https://fctl.sh/releases/v0.40.0/fctl-aarch64-apple-darwin.tar.gz"
-  sha256 "fa280ae4b247fecfc60f5ad3a49af3550f0cf06b3bda6aa78463499e8aa08536"
+  url "https://fctl.sh/releases/v0.40.1/fctl-aarch64-apple-darwin.tar.gz"
+  sha256 "732251edbcb1d5ab74a3260f080d70465bcc5a627d4d820923eb5fe2c58271c1"
   license "MIT"
   # Intel Macs got 0.7.0 as version "64-apple-darwin", which sorts above every
   # release, so brew upgrade only replaces it under a new version scheme.
@@ -17,21 +17,21 @@ class Fctl < Formula
   # finds "64-apple-darwin" or "64-unknown-linux-musl" first, so those set it.
   on_macos do
     on_intel do
-      url "https://fctl.sh/releases/v0.40.0/fctl-x86_64-apple-darwin.tar.gz"
-      version "0.40.0"
-      sha256 "4ed398e29902a5f813193f3ddb4cbf396f8e3c01982075891827d73e617e4923"
+      url "https://fctl.sh/releases/v0.40.1/fctl-x86_64-apple-darwin.tar.gz"
+      version "0.40.1"
+      sha256 "aea97d8d95da4e71db2d73945ca7fcfe0e60f1700bd0e556f6a46cc8dd8e9612"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://fctl.sh/releases/v0.40.0/fctl-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "0436fb1effb362d2126e62ace16f9ae175ff50482016f52daee77f2379388839"
+      url "https://fctl.sh/releases/v0.40.1/fctl-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e636d8287f159d278e8426c14e558840ba52e3171cc9b12786f0d53cbe1cb158"
     end
     on_intel do
-      url "https://fctl.sh/releases/v0.40.0/fctl-x86_64-unknown-linux-musl.tar.gz"
-      version "0.40.0"
-      sha256 "f0ca35eda91b9390862a08c44a023a64588d5275b4176f19b647ebe2a9488241"
+      url "https://fctl.sh/releases/v0.40.1/fctl-x86_64-unknown-linux-musl.tar.gz"
+      version "0.40.1"
+      sha256 "40b5abb4e566164452b1ef34d0b16e4624e7dcad7ca34c0e12a83c2ee66b1e04"
     end
   end
 
